@@ -1,0 +1,9 @@
+{
+  "platform": "windows",
+  "version": "1.1.19",
+  "releaseTag": "win-v1.1.19",
+  "fileName": "Cine-Setup-1.1.19.exe",
+  "url": "https://github.com/pablovaldugapv/cine-download/releases/download/win-v1.1.19/Cine-Setup-1.1.19.exe",
+  "size": 124607646,
+  "sha256": "d5a647a7ec3e55481638b75a2c96a04f1e4d88095fb9bcd7fd177d4acad55974"
+}
