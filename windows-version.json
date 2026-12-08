@@ -1,9 +1,9 @@
 {
   "platform": "windows",
-  "version": "1.1.21",
-  "releaseTag": "win-v1.1.21",
-  "fileName": "Cine-Setup-1.1.21.exe",
-  "url": "https://github.com/pablovaldugapv/cine-download/releases/download/win-v1.1.21/Cine-Setup-1.1.21.exe",
-  "size": 124618052,
-  "sha256": "188a4de078d735371a42d79918d3e8aabc3ed1bd2177b0352e2ff0cc8a28a8d2"
+  "version": "1.2.0",
+  "releaseTag": "win-v1.2.0",
+  "fileName": "Cine-Setup-1.2.0.exe",
+  "url": "https://github.com/pablovaldugapv/cine-download/releases/download/win-v1.2.0/Cine-Setup-1.2.0.exe",
+  "size": 124627095,
+  "sha256": "6007b1669b3bd1f13b77d52308354a7444b5f88d88e384f902ca2003b435cc79"
 }
