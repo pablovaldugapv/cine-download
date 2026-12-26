@@ -1,8 +1,8 @@
 {
   "platform": "samsung-tizen",
   "appId": "CineTV0001.Cine",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "url": "https://pablovaldugapv.github.io/cine-download/Cine-Tizen.wgt",
-  "size": 3824748,
-  "sha256": "83475b434d8db60f5be0f12658fac03456a7b7a65ba6b3150776f3a31b9db6bc"
+  "size": 3825401,
+  "sha256": "aafc9c5cb614c17bdfb1144f59797f91d2c0183b3af1a8467b1c898ac76cdd63"
 }
