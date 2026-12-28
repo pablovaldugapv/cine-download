@@ -1,9 +1,9 @@
 {
   "platform": "windows",
-  "version": "1.3.8",
-  "releaseTag": "win-v1.3.8",
-  "fileName": "Cine-Setup-1.3.8.exe",
-  "url": "https://github.com/pablovaldugapv/cine-download/releases/download/win-v1.3.8/Cine-Setup-1.3.8.exe",
-  "size": 126730512,
-  "sha256": "0b565c33088118f8a35869ad7a48419d76efd0b260195ad7353c7e9cdc135b50"
+  "version": "1.3.9",
+  "releaseTag": "win-v1.3.9",
+  "fileName": "Cine-Setup-1.3.9.exe",
+  "url": "https://github.com/pablovaldugapv/cine-download/releases/download/win-v1.3.9/Cine-Setup-1.3.9.exe",
+  "size": 126731547,
+  "sha256": "668987817d14b70f16f5e14618b829f93a1fb2309e727fc48de20d7fa4ff03fc"
 }
